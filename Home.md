@@ -125,5 +125,24 @@ RUB_ZOOM_OUT_Y
 ```
 
 ## Scale and Translate Bounds
+Nobody wants to be lost. Zooming in or out way too far, or panning of the screen, should be avoided, which is why EasyPZ uses sensible defaults for limits on scale and translate. If you want different settings, or you want to disable these limits, here's what you have to do!
+
+When using the HTML-based instantiation of EasyPZ, the boundary options can be passed as shown here:
+
+```html
+<svg easypz='{"applyTransformTo": "svg > *", "options": { minScale: 0.8, maxScale: 10, bounds: { top: -50, right: 50, bottom: 50, left: -50 }} }' width="400" height="400">
+```
+
+When using the JS-based instantiation of EasyPZ, the boundary options can be used as third parameter of EasyPZ:
+
+```javascript
+new EasyPZ(document.getElementsByClassName('svg')[0], function(transform)
+{
+    // Use transform.scale, transform.translateX, transform.translateY to update your visualization
+}, { minScale: 0.8, maxScale: 10, bounds: { top: -50, right: 50, bottom: 50, left: -50 } });
+```
+
+Above, we show the default boundaries for scale and translate. Feel free to replace them with other values. To disable any of the bounds, you can just set them to NaN, and EasyPZ will zoom in and out, and pan, infinitely.
+
 
 # Extending EasyPZ
