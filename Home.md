@@ -5,7 +5,7 @@ To load EasyPZ, you can either use the npm package easypz (`npm i easypz`), or y
 <script src="https://code.easypz.io/easypz.latest.js"></script>
 ```
 
-# Enabling Easypz
+# Enabling EasyPZ
 To use EasyPZ, it needs to be bound to an element, usually a SVG element. This can be either done in HTML:
 
 ```html
@@ -67,7 +67,62 @@ function nameOfYourTransformFunction(transform)
 }
 ```
 
-## Modes
+## Methods
+There are many ways of panning and zooming available, including variations. Developers can use which of these modes to enable in their visualization.
+
+When using the HTML-based instantiation of EasyPZ, the enabled modes, as shown below, can be passed as shown here:
+
+```html
+<svg easypz='{"applyTransformTo": "svg > *", "modes": ["SIMPLE_PAN", "HOLD_ZOOM_IN", "CLICK_HOLD_ZOOM_OUT", "WHEEL_ZOOM", "PINCH_ZOOM", "DBLCLICK_ZOOM_IN", "DBLRIGHTCLICK_ZOOM_OUT"]}' width="400" height="400">
+```
+
+When using the JS-based instantiation of EasyPZ, the enabled modes, as shown below, can be used as fourth parameter of EasyPZ:
+
+```javascript
+new EasyPZ(document.getElementsByClassName('svg')[0], function(transform)
+{
+    // Use transform.scale, transform.translateX, transform.translateY to update your visualization
+}, null, ["SIMPLE_PAN", "HOLD_ZOOM_IN", "CLICK_HOLD_ZOOM_OUT", "WHEEL_ZOOM", "PINCH_ZOOM", "DBLCLICK_ZOOM_IN", "DBLRIGHTCLICK_ZOOM_OUT"]);
+```
+
+The list is:
+
+```
+SIMPLE_PAN
+FLICK_PAN
+HOLD_ZOOM_IN
+HOLD_ZOOM_OUT
+CLICK_HOLD_ZOOM_IN
+CLICK_HOLD_ZOOM_OUT
+DBLCLICK_ZOOM_IN
+DBLCLICK_ZOOM_OUT
+DBLRIGHTCLICK_ZOOM_IN
+DBLRIGHTCLICK_ZOOM_OUT
+WHEEL_ZOOM
+WHEEL_ZOOM_MOMENTUM
+PINCH_ZOOM
+PINCH_ZOOM_QUADRATIC
+PINCH_ZOOM_POWER_FOUR
+PINCH_ZOOM_MOMENTUM
+PINCH_PAN
+WHEEL_PAN_X
+WHEEL_PAN_Y
+BRUSH_ZOOM
+BRUSH_ZOOM_X
+BRUSH_ZOOM_Y
+DYNAMIC_ZOOM_X_STATIC
+DYNAMIC_ZOOM_X_ORIGINAL_PAN
+DYNAMIC_ZOOM_X_NORMAL_PAN
+DYNAMIC_ZOOM_X_ADJUSTABLE
+DYNAMIC_ZOOM_Y_STATIC
+DYNAMIC_ZOOM_Y_ORIGINAL_PAN
+DYNAMIC_ZOOM_Y_NORMAL_PAN
+DYNAMIC_ZOOM_Y_ADJUSTABLE
+RUB_ZOOM_IN_X
+RUB_ZOOM_IN_Y
+RUB_ZOOM_OUT_X
+RUB_ZOOM_OUT_Y
+```
 
 ## Scale and Translate Bounds
 
