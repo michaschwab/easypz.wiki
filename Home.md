@@ -66,7 +66,7 @@ function nameOfYourTransformFunction(transform)
     // Use transform.scale, transform.translateX, transform.translateY to update your visualization
 }
 ```
-### Manual Implementation
+### Manual Implementation (Very Rarely Needed)
 Using the `onPanned` and `onZoomed` can be done the same way as the onTransformed method, since these two functions are passed the same transformation object. However, they also allow to manually track the total transformation if used together with `onResetAbsoluteScale`. They are passed each individual scale and position change. Implementation will vary from case to case and is extremely rarely needed. If you need help with this, please feel free to contact us.
 
 ## Methods
