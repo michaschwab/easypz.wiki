@@ -69,8 +69,8 @@ function nameOfYourTransformFunction(transform)
 ### Manual Implementation (Very Rarely Needed)
 Using the `onPanned` and `onZoomed` can be done the same way as the onTransformed method, since these two functions are passed the same transformation object. However, they also allow to manually track the total transformation if used together with `onResetAbsoluteScale`. They are passed each individual scale and position change. Implementation will vary from case to case and is extremely rarely needed. If you need help with this, please feel free to contact us.
 
-## Methods
-There are many ways of panning and zooming available, including variations. Developers can use which of these modes to enable in their visualization.
+## Pan and Zoom Methods
+Many ways of panning and zooming are available, including variations. Developers can use which of these modes to enable in their visualization.
 
 When using the HTML-based instantiation of EasyPZ, the enabled modes, as shown below, can be passed as shown here:
 
