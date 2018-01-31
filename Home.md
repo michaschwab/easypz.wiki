@@ -41,7 +41,10 @@ This is the method used at http://demos.easypz.io/ and for examples such as [thi
 Here, the transformation is applied to all top level elements of the SVG. Nested elements do not need the transformation, since transformations on a SVG element are applied to its child elements. The selector can be easily changed however, for example to keep legends static.
 
 ### Implementation using onTransformed
-The zooming and panning can not always occur as SVG transformation, and may require changes in SVG paths, or could be used for other visualizations altogether, such as canvas and WebGL. For those cases, EasyPZ will still compute the total translate and scale required, and hand over the task of applying this knowledge to the developer. Examples are [this force layout](https://bl.ocks.org/michaschwab/d1f00f040ba726785b03ac9477b4711f) and [this canvas-based example](https://jsfiddle.net/michaschwab/wpkLjrfh/4/).
+The zooming and panning can not always occur as SVG transformation, and may require changes in SVG paths, or could be used for other visualizations altogether, such as canvas and WebGL. For those cases, EasyPZ will still compute the total translate and scale required, and hand over the task of applying this knowledge to the developer. Examples are
+* [this force layout](https://bl.ocks.org/michaschwab/d1f00f040ba726785b03ac9477b4711f) by updating d3 scale functions
+* [this choropleth map](https://bl.ocks.org/michaschwab/d43ea0481a0f7940d459520726a18b25) by updating d3 projections
+* [this canvas-based example](https://jsfiddle.net/michaschwab/wpkLjrfh/4/)
 
 This method can be used both with the HTML and the JS-based instantiation of EasyPZ. The two examples above use the JS based version:
 
