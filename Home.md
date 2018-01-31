@@ -1,5 +1,5 @@
 # Loading EasyPZ
-To load EasyPZ, you can either use the npm package easypz (`npm i easypz`), or you can use the online version:
+To load EasyPZ, you can either use the [npm package](https://www.npmjs.com/package/easypz) (`npm i easypz -P`), or you can use the online version:
 
 ```html
 <script src="https://code.easypz.io/easypz.latest.js"></script>
