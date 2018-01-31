@@ -144,7 +144,7 @@ When using the JS-based instantiation of EasyPZ, the boundary options can be use
 new EasyPZ(document.getElementsByClassName('svg')[0], function(transform)
 {
     // Use transform.scale, transform.translateX, transform.translateY to update your visualization
-}, { minScale: 0.8, maxScale: 10, bounds: { top: -50, right: 50, bottom: 50, left: -50 } });
+}, { minScale: 0.8, maxScale: 10, bounds: { top: -150, right: 150, bottom: 150, left: -150 } });
 ```
 
 Above, we show the default boundaries for scale and translate. Feel free to replace them with other values. To disable any of the bounds, you can just set them to NaN, and EasyPZ will zoom in and out, and pan, infinitely.
