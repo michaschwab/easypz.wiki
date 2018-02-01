@@ -92,29 +92,30 @@ new EasyPZ(document.getElementsByClassName('svg')[0], function(transform)
 
 The list is:
 
-```
-SIMPLE_PAN
-FLICK_PAN
-HOLD_ZOOM_IN
-HOLD_ZOOM_OUT
-CLICK_HOLD_ZOOM_IN
-CLICK_HOLD_ZOOM_OUT
-DBLCLICK_ZOOM_IN
-DBLCLICK_ZOOM_OUT
-DBLRIGHTCLICK_ZOOM_IN
-DBLRIGHTCLICK_ZOOM_OUT
-WHEEL_ZOOM
-WHEEL_ZOOM_MOMENTUM
-PINCH_ZOOM
-PINCH_ZOOM_QUADRATIC
-PINCH_ZOOM_POWER_FOUR
-PINCH_ZOOM_MOMENTUM
-PINCH_PAN
-WHEEL_PAN_X
-WHEEL_PAN_Y
-BRUSH_ZOOM
-BRUSH_ZOOM_X
-BRUSH_ZOOM_Y
+Name                          | Description
+------------------------------|-------------
+SIMPLE_PAN                    | Standard Panning with a 1:1 mapping between pointer movement and pan.
+FLICK_PAN                     | Standard Panning, except when the pointer is released while moving, the panning will continue for a while until it comes to a stop.
+HOLD_ZOOM_IN                  | Hold the pointer still to zoom in.
+HOLD_ZOOM_OUT                 | Hold the pointer still to zoom out.
+CLICK_HOLD_ZOOM_IN            | Click (Mouse Down, Mouse Up), and then hold the pointer still to zoom in.
+CLICK_HOLD_ZOOM_OUT           | Click (Mouse Down, Mouse Up), and then hold the pointer still to zoom out.
+DBLCLICK_ZOOM_IN              | Double Click to zoom in.
+DBLCLICK_ZOOM_OUT             | Double Click to zoom out.
+DBLRIGHTCLICK_ZOOM_IN         | Double Right Click to zoom in.
+DBLRIGHTCLICK_ZOOM_OUT        | Double Right Click to zoom out.
+WHEEL_ZOOM                    | Scroll Wheel to zoom in and out. Linear Mapping.
+WHEEL_ZOOM_MOMENTUM           | Scroll Wheel to zoom in and out, but like Flick Pan, the zooming is continued for a while after stopping the scrolling before coming to a stop.
+PINCH_ZOOM                    | Two finger zoom. Linear Mapping.
+PINCH_ZOOM_QUADRATIC          | Two finger zoom. Quadratic Mapping: Small changes are similar to linear pinch zoom, but larger changes lead to much bigger changes in the visualization.
+PINCH_ZOOM_POWER_FOUR         | Two finger zoom. Power of Four Mapping: Small changes are similar to linear pinch zoom, but larger changes lead to much much bigger changes in the visualization.
+PINCH_ZOOM_MOMENTUM           | Two finger zoom, but with momentum, similar to flick pan.
+PINCH_PAN                     | Like Pinch Zoom, except it can only be used to pan the visualization, not to zoom.
+WHEEL_PAN_X                   | Using the Scroll Wheel to pan horizontally.
+WHEEL_PAN_Y                   | Using the Scroll Wheel to pan vertically, similar to normal page scroll.
+BRUSH_ZOOM                    | 2D Brush to zoom in.
+BRUSH_ZOOM_X                  | 1D Horizontal Brush to zoom in.
+BRUSH_ZOOM_Y                  | 1D Vertical Brush to zoom in.
 DYNAMIC_ZOOM_X_STATIC
 DYNAMIC_ZOOM_X_ORIGINAL_PAN
 DYNAMIC_ZOOM_X_NORMAL_PAN
@@ -127,7 +128,7 @@ RUB_ZOOM_IN_X
 RUB_ZOOM_IN_Y
 RUB_ZOOM_OUT_X
 RUB_ZOOM_OUT_Y
-```
+
 
 ## Scale and Translate Bounds
 Nobody wants to be lost. Zooming in or out way too far, or panning of the screen, should be avoided, which is why EasyPZ uses sensible defaults for limits on scale and translate. If you want different settings, or you want to disable these limits, here's what you have to do!
