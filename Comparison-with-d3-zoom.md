@@ -1,6 +1,6 @@
 d3.zoom is great. For many default purposes of visualization creators, it works just as well as EasyPZ:
 
-d3.zoom..
+Like EasyPZ, d3.zoom..
 * Works for SVG or other languages such as canvas
 * Has pinch to zoom (mobile)
 * Tracks the total transformation
