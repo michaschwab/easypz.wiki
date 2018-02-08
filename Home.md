@@ -136,7 +136,7 @@ Nobody wants to be lost. Zooming in or out way too far, or panning of the screen
 When using the HTML-based instantiation of EasyPZ, the boundary options can be passed as shown here:
 
 ```html
-<svg easypz='{"applyTransformTo": "svg > *", "options": { minScale: 0.8, maxScale: 10, bounds: { top: -50, right: 50, bottom: 50, left: -50 }} }' width="400" height="400">
+<svg easypz='{"applyTransformTo": "svg > *", "options": { "minScale": 0.8, "maxScale": 10, "bounds": { "top": -50, "right": 50, "bottom": 50, "left": -50 }} }' width="400" height="400">
 ```
 
 When using the JS-based instantiation of EasyPZ, the boundary options can be used as third parameter of EasyPZ:
