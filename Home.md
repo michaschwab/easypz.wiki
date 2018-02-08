@@ -148,7 +148,20 @@ new EasyPZ(document.getElementsByClassName('svg')[0], function(transform)
 }, { minScale: 0.8, maxScale: 10, bounds: { top: -150, right: 150, bottom: 150, left: -150 } });
 ```
 
-Above, we show the default boundaries for scale and translate. Feel free to replace them with other values. To disable any of the bounds, you can just set them to NaN, and EasyPZ will zoom in and out, and pan, infinitely.
+Above, we show the default boundaries for scale and translate. Feel free to replace them with other values. To disable any of the bounds, you can just set them to NaN, and EasyPZ will zoom in and out, and pan, infinitely:
+
+```html
+<svg easypz='{"applyTransformTo": "svg > *", "options": { "minScale": "NaN", "maxScale": "NaN", "bounds": { "top": "NaN", "right": "NaN", "bottom": "NaN", "left": "NaN" }} }' width="400" height="400">
+```
+
+When using the JS-based instantiation of EasyPZ, the boundary options can be used as third parameter of EasyPZ:
+
+```javascript
+new EasyPZ(document.getElementsByClassName('svg')[0], function(transform)
+{
+    // Use transform.scale, transform.translateX, transform.translateY to update your visualization
+}, { minScale: NaN, maxScale: NaN, bounds: { top: NaN, right: NaN, bottom: NaN, left: NaN } });
+```
 
 
 # Extending EasyPZ
